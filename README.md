@@ -19,7 +19,7 @@ Models compared (same data split, same test images):
 Python 3.10+.
 
 ```bash
-git clone <this-repo-url> cifake-detector && cd cifake-detector
+git clone https://github.com/Kyzaqu/cifake-detector.git && cd cifake-detector
 pip install -r requirements.txt
 ```
 A CUDA GPU is recommended (a free Google Colab T4 works). CPU also works but the
@@ -30,8 +30,11 @@ full ResNet-18 run takes hours; use the `QUICK=1` option below to check on CPU.
 Dataset: *CIFAKE: Real and AI-Generated Synthetic Images* (Bird & Lotfi, 2024), Kaggle:
 <https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images>
 
-**Option A – Kaggle API** (needs `~/.kaggle/kaggle.json` from Kaggle → Settings → Create New Token):
+**Option A – Kaggle API.** On Kaggle → Settings → API, create a token, then make it available
+to the Kaggle tool (an older `~/.kaggle/kaggle.json` file also works):
 ```bash
+pip install -U kaggle
+export KAGGLE_API_TOKEN=<your token>
 bash scripts/download_data.sh
 ```
 **Option B – manual:** download the zip from the page above and extract it so the folders are
