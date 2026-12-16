@@ -1,6 +1,6 @@
 # AI-Generated Image Detection on CIFAKE (CECS 456 – Project 1)
 
-Author: **[Your Name]** (individual project – all code, models and experiments are by the author)
+Author: **Kevin Luu**
 
 Binary classifier that separates real photographs (CIFAR-10) from AI-generated images
 (Stable Diffusion v1.4) in the CIFAKE dataset, and a study of how JPEG compression,
