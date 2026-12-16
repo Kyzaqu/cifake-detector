@@ -1,0 +1,18 @@
+{
+  "model": "simplecnn",
+  "out": "runs/simplecnn",
+  "cache": "data/cache/cifake.npz",
+  "aug": "basic",
+  "epochs": 20,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "batch_size": 256,
+  "seed": 42,
+  "train_subset": 0,
+  "no_pretrained": false,
+  "num_workers": 2,
+  "device": "cuda",
+  "params": 812257,
+  "n_train": 89663,
+  "n_val": 9959
+}

@@ -1,0 +1,18 @@
+{
+  "model": "resnet18",
+  "out": "runs/resnet18",
+  "cache": "data/cache/cifake.npz",
+  "aug": "basic",
+  "epochs": 8,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "batch_size": 128,
+  "seed": 42,
+  "train_subset": 0,
+  "no_pretrained": false,
+  "num_workers": 2,
+  "device": "cuda",
+  "params": 11177025,
+  "n_train": 89663,
+  "n_val": 9959
+}

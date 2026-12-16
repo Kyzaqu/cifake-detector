@@ -1,0 +1,5 @@
+{
+  "best_epoch": 8,
+  "best_val_auc": 0.9989402702157691,
+  "total_train_time_s": 861.9390761852264
+}
