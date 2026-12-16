@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Download CIFAKE from Kaggle into data/cifake/{train,test}/{REAL,FAKE}.
-# Needs a Kaggle API token: https://www.kaggle.com/settings -> "Create New Token",
-# saved as ~/.kaggle/kaggle.json (chmod 600), or KAGGLE_USERNAME / KAGGLE_KEY env vars.
+# Needs a Kaggle API token (https://www.kaggle.com/settings -> API): set KAGGLE_API_TOKEN,
+# or save it to ~/.kaggle/access_token, or use an older ~/.kaggle/kaggle.json file.
 set -euo pipefail
 mkdir -p data
 kaggle datasets download -d birdy654/cifake-real-and-ai-generated-synthetic-images -p data
